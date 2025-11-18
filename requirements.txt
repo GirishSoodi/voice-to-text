@@ -1,0 +1,5 @@
+PyQt5>=5.15
+SpeechRecognition>=3.8
+pydub>=0.25
+python-docx>=0.8.11
+PyAudio>=0.2.12
